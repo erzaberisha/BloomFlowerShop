@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bouquets Shop</title>
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/bouquets.css">
+  <link rel="icon" type="image/png" href="../pic/bloom.png">
+</head>
+
+<body>
+  <header class="navbar">
+    <nav class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="bouquets.html" class="active">Bouquets</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="createaccount.html" class="sign-in-btn">Create Account</a>
+  </header>
+
+  <div class="bouquet-layout">
+    <div class="filter-choose-inline">
+      <div class="filter-inline">
+        <span class="filter-title">Price:</span>
+        <span id="minPriceLabel">$10</span>
+        <input type="range" id="priceRange" min="10" max="200" value="200">
+        <span id="maxPriceLabel">$200</span>
+        <button id="applyPriceFilter" class="apply-btn">Apply</button>
+      </div>
+
+      <form class="choose-inline" id="flowerFilterForm" action="#" method="get">
+        <span class="filter-title">Choose Flower:</span>
+        <label><input type="checkbox" name="flowers" value="Roses">Roses</label>
+        <label><input type="checkbox" name="flowers" value="Tulip">Tulip</label>
+        <label><input type="checkbox" name="flowers" value="Orchid">Orchid</label>
+        <label><input type="checkbox" name="flowers" value="Lily">Lily</label>
+        <button type="submit" class="apply-btn">Filter</button>
+        <span>OR</span>
+        <a href="createbouquets.html" class="create-btn">Create Bouquet</a>
+      </form>
+    </div>
+  </div>
+
+  <div class="row-deals-video">
+    <div class="hottest-deals">
+      <h3>Hottest Deals</h3>
+
+      <div class="deal-card">
+        <img src="../picsForBouquets/Anthurium.jpg" alt="Anthurium">
+        <div class="deal-info">
+          <p>EVENING 12</p>
+          <span class="oldp">$39.99</span>
+          <span class="newp">$29.99</span>
+        </div>
+        <span class="sale-badge">Sale</span>
+      </div>
+
+      <div class="deal-card">
+        <img src="../picsForBouquets/Bluebell.jpg" alt="Bluebell">
+        <div class="deal-info">
+          <p>Elegant Roses</p>
+          <span class="oldp">$30.99</span>
+          <span class="newp">$22.50</span>
+        </div>
+        <span class="sale-badge">Sale</span>
+      </div>
+    </div>
+
+    <div class="video-section">
+      <video controls muted autoplay>
+        <source src="../media/flower1.mp4" type="video/mp4">
+        <track src="../media/captions.vtt" kind="subtitles" srclang="en" label="English" default>
+      </video>
+
+      <div class="audio">
+        <audio controls loop>
+          <source src="../media/myAudio.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+    </div>
+  </div>
+
+  <section class="products">
+    <h4 class="section-title">OUR BOUQUETS</h4>
+
+    <div class="product-grid" id="productsGrid"></div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Bouquets Shop. All rights reserved.</p>
+  </footer>
+
+  <script src="../js/navbar.js"></script>
+  <script src="../js/bouquets.js"></script>
+
+</body>
+</html>

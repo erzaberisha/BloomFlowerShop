@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flower Shop</title>
+
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/home.css">
+  <link rel="icon" type="image/png" href="../pic/bloom.png">
+</head>
+
+<body>
+
+<header class="navbar">
+  <nav class="nav-links">
+    <a href="home.html" class="active">Home</a>
+    <a href="aboutus.html">About Us</a>
+    <a href="bouquets.html">Bouquets</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a href="createaccount.html" class="sign-in-btn" id="authBtn">Create Account</a>
+</header>
+
+<!-- SEARCH BAR -->
+<div id="search-bar">
+  <img src="../pic/bloom.png" alt="logo">
+  <form id="search" action="bouquets.html" method="get">
+    <input id="inputsearch" type="text" placeholder="Search for flowers">
+    <input id="searchbtn" type="submit" value="SEARCH">
+  </form>
+</div>
+
+<!-- HERO SECTION -->
+<section class="container">
+  <img class="background" src="../pic/background2.jpg" alt="Background flowers">
+  <div class="text-button">
+    <h2 class="qoutes">Life is better with flowers.</h2>
+    <a href="bouquets.html" class="button-link">Buy now!</a>
+  </div>
+</section>
+
+<!-- BEST SELLERS -->
+<h3 class="title">Our Best Sellers</h3>
+
+<div class="cards-container" id="bestSellersContainer">
+  <!-- Products load from API here -->
+</div>
+
+<!-- ABOUT SECTION -->
+<section id="AboutUs" class="about-section">
+  <h2>Our boutique</h2>
+  <p>
+    A cozy floral space where every bouquet is crafted with care, fresh blooms, and a touch of elegance.
+    <br> Discover flowers designed to brighten every moment.
+  </p>
+
+  <div class="slideshow-container">
+    <img class="slide" src="../pic/shop3.jpg" alt="Shop Image 1">
+    <img class="slide" src="../pic/shop2.jpg" alt="Shop Image 2">
+    <img class="slide" src="../pic/shop1.jpg" alt="Shop Image 3">
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="Reviews" class="reviews-section">
+  <h2>What Our Customers Say</h2>
+
+  <div class="reviews-container">
+    <div class="review-card">
+      <div class="stars" style="--rating: 100%;"></div>
+      <p>"Beautiful flowers, arrived fresh and on time! Highly recommend."</p>
+      <span>- Sarah L.</span>
+    </div>
+
+    <div class="review-card">
+      <div class="stars" style="--rating: 100%;"></div>
+      <p>"Amazing service and stunning arrangements, my guests loved them."</p>
+      <span>- John D.</span>
+    </div>
+
+    <div class="review-card">
+      <div class="stars" style="--rating: 95%;"></div>
+      <p>"Lovely experience, will definitely order again."</p>
+      <span>- Emma W.</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="Contact" class="contact-section">
+  <h2>Contact Us</h2>
+  <p>Have questions or want to place a custom order? Reach out to us!</p>
+
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-column">
+      <h3>About Us</h3>
+      <p>We bring the beauty of nature to you with flowers and special arrangements.</p>
+    </div>
+
+    <div class="footer-column footer-links">
+      <h3>Quick Links</h3>
+      <a href="aboutus.html">About Us</a>
+      <a href="bouquets.html">Bouquets</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="footer-column footer-social">
+      <h3>Follow Us</h3>
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    &copy; 2026 Flower Shop. All Rights Reserved.
+  </div>
+</footer>
+
+<script src="../js/navbar.js"></script>
+<script src="../js/home.js"></script>
+</body>
+</html>

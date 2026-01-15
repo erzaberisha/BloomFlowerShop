@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create Account</title>
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/createaccount.css" />
+  <link rel="icon" type="image/png" href="../pic/bloom.png">
+
+</head>
+<body>
+<header class="navbar">
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="aboutus.html">About Us</a>
+    <a href="bouquets.html">Bouquets</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="auth-buttons">
+    <a href="login.html" class="sign-in-btn">Log in</a>
+  </div>
+</header>
+
+  <div class="bg-img"></div>
+
+  <div class="auth-modal-container">
+  <form class="auth-form" action="#" method="post">
+    <fieldset class="auth-fieldset">
+      <legend>Create Account</legend>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">First Name</label>
+          <input id="name" name="name" type="text" placeholder="Enter your first name" required class="form-input" maxlength="30"/>
+        </div>
+        <div class="form-group">
+          <label for="surname">Last Name</label>
+          <input id="surname" name="surname" type="text" placeholder="Enter your last name" required class="form-input" maxlength="30"/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="Enter your email" required class="form-input"/>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input id="phone" name="phone" type="tel" placeholder="Enter phone number" class="form-input"/>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="birthdate">Date of Birth</label>
+          <input id="birthdate" name="birthdate" type="date" class="form-input"/>
+        </div>
+        <div class="form-group">
+          <label for="location">Location</label>
+          <select id="location" name="location" class="form-select">
+            <option value="">Choose</option>
+            <option value="kosove">Kosovë</option>
+            <option value="albania">Shqipëri</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="address">Address</label>
+        <textarea id="address" name="address" class="form-textarea" placeholder="Enter your address"></textarea>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="Create a password" required class="form-input" pattern=".{6,}" title="Minimum 6 characters"/>
+        </div>
+        <div class="form-group">
+          <label for="confirmPassword">Confirm Password</label>
+          <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Confirm password" required class="form-input" pattern=".{6,}" title="Minimum 6 characters"/>
+        </div>
+      </div>
+
+      <div class="form-options">
+        <input type="checkbox" id="agree" name="agree" required/>
+        <label for="agree">I agree to the <a href="#" class="auth-link">Terms & Conditions</a></label>
+      </div>
+
+      <div class="auth-actions">
+      <button type="submit" class="auth-button">Create Account</button>
+      <p class="auth-switch">
+      Already have an account?
+    <a href="login.html">Log in</a>
+  </p>
+</div>
+    </fieldset>
+
+      <div class="footer-bottom">
+        &copy; 2026 Flower Shop. All Rights Reserved.
+        </div>
+      </footer>
+
+  </form>
+  <script src="../js/createaccount.js"></script>
+  <script src="../js/navbar.js"></script>
+</body>
+</html>

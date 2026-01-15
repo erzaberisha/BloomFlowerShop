@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Log in</title>
+
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/login.css">
+  <link rel="icon" type="image/png" href="../pic/bloom.png">
+</head>
+<body>
+
+<header class="navbar">
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="aboutus.html">About Us</a>
+    <a href="bouquets.html">Bouquets</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a href="createaccount.html" class="sign-in-btn">Create Account</a>
+</header>
+
+<div class="login-wrapper">
+  <form class="login-form">
+    <h2>Log in</h2>
+
+    <label>Email</label>
+    <input type="email" id="loginEmail" placeholder="Enter your email" required>
+
+    <label>Password</label>
+    <input type="password" id="loginPassword" placeholder="Enter your password" required>
+
+    <div class="options">
+      <label class="remember">
+        <input type="checkbox"> Remember me
+      </label>
+      <a href="#" class="forgot">Forgot password?</a>
+    </div>
+
+    <button type="submit">LOG IN</button>
+
+    <p class="register-link">
+      Don’t have an account?
+      <a href="createaccount.html">Create Account</a>
+    </p>
+  </form>
+</div>
+
+<div class="footer-bottom">
+  &copy; 2026 Flower Shop. All Rights Reserved.
+</div>
+
+<script src="../js/login.js"></script>
+<script src="../js/navbar.js"></script>
+</body>
+</html>

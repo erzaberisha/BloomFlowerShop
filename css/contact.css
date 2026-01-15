@@ -1,0 +1,151 @@
+/* BODY */
+body.contactus-container {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(to bottom right, #fff1f3, #ffe8d6);
+    margin: 0;
+    padding: 0;
+}
+/* CONTACT SECTION */
+.contactus {
+    background-color: #fff7f0;
+    padding: 60px;
+    border-radius: 30px;
+    box-shadow: 0 15px 35px #9a977c;
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    width: 95%;
+    margin: 50px auto;
+}
+
+.contacts {
+    flex: 1 1 400px;
+}
+
+.map-container {
+    flex: 1 1 400px;
+    min-height: 450px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* CONTACT INFO */
+.contacts p {
+    margin: 14px 0;
+    font-size: 20px;
+    color: #6b4c3b;
+    font-weight: 600;
+}
+
+.working-hours {
+    margin: 6px 0;
+    font-size: 18px;
+    font-weight: 500;
+    color: #6b4c3b;
+}
+
+/* SOCIAL */
+.social-list {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+    margin-top: 20px;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.social-list img {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    object-fit: cover;
+    transition: 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+}
+
+.social-list img:hover {
+    transform: scale(1.15);
+}
+
+/* FORM */
+.contactus-input {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: 2px solid #d7c0aa;
+    outline: none;
+    background-color: white;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+.contactus-input:focus {
+    border-color: #a58f79;
+    box-shadow: 0 0 8px rgba(165,143,121,0.4);
+}
+
+.submit {
+    background-color: #c59b7a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 14px 0;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: 0.3s ease;
+}
+
+.submit:hover {
+    background-color: #a67d5a;
+    transform: translateY(-2px);
+}
+
+.contact-form .help {
+    font-size: 20px;
+    color: #6b4c3b;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 22px;
+    margin-top: 32px;
+    color: #555;
+    background-color: #fff7f0;
+    font-size: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .contactus {
+        flex-direction: column;
+        padding: 40px 25px;
+    }
+
+    .map-container {
+        min-height: 300px;
+    }
+}
+
+@media (max-width: 600px) {
+    .contactus {
+        padding: 30px 20px;
+    }
+
+    .contacts p {
+        font-size: 18px;
+    }
+
+    .working-hours {
+        font-size: 16px;
+    }
+}

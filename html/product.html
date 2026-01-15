@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details</title>
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/product.css">
+  <link rel="icon" type="image/png" href="../pic/bloom.png">
+</head>
+<body>
+        <header class="navbar">
+    <nav class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="bouquets.html">Bouquets</a>
+            <a href="contact.html">Contact</a>
+    </nav>
+        <a href="createaccount.html" class="sign-in-btn">Create Account</a>
+    </header>
+
+  <main class="product-container">
+
+    <div class="product-img">
+      <img id="productImage" alt="Product image">
+    </div>
+
+    <div class="product-info">
+      <h1 id="productName"></h1>
+      <p id="productDesc"></p>
+      <p class="price" id="productPrice"></p>
+
+      <label for="sizeSelect">Choose size:</label>
+      <select id="sizeSelect">
+        <option value="small">Small</option>
+        <option value="medium">Medium (+$10)</option>
+        <option value="large">Large (+$20)</option>
+      </select>
+      <button class="order-btn" id="orderBtn">Order Now</button>
+  <table class="delivery-table">
+  <caption>Delivery Options</caption>
+  <thead>
+    <tr>
+      <th scope="col">City</th>
+      <th scope="col">Delivery Time</th>
+      <th scope="col">Price</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Prishtina</th>
+      <td>Same Day</td>
+      <td>$5</td>
+    </tr>
+    <tr>
+      <th scope="row">Other Cities</th>
+      <td>1–2 Days</td>
+      <td>$10</td>
+    </tr>
+  </tbody>
+</table>
+    </div>
+  </main>
+  <footer>
+  &copy; 2026 Flower Shop. All Rights Reserved.
+</footer>
+  <script src="../js/product.js"></script>
+  <script src="../js/navbar.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+[
+  { "name": "Daffodil", "img": "../picsForBouquets/Daffodil.jpg", "price": 29.99, "description": "Fresh Daffodil bouquet, handpicked with care." },
+  { "name": "Spring Tulips", "img": "../picsForBouquets/tulip.jpg", "price": 24.99, "description": "Bright and colorful Tulip bouquet, perfect for spring." },
+  { "name": "Dahlia", "img": "../picsForBouquets/Dahlia.jpg", "price": 22.99, "description": "Elegant Dahlia bouquet, hand-arranged for special occasions." },
+  { "name": "Daisy", "img": "../picsForBouquets/daisy.jpg", "price": 87.99, "description": "Cheerful Daisy bouquet, ideal for gifting or decorating." },
+  { "name": "Dandelion", "img": "../picsForBouquets/Dandelion.jpg", "price": 78.99, "description": "Bright Dandelion bouquet, cheerful and sunny." },
+  { "name": "DontForgetMeNot", "img": "../picsForBouquets/Forget-Me-Not.jpg", "price": 23.99, "description": "Delicate bouquet of Forget-Me-Nots, a symbol of remembrance." },
+  { "name": "Freesia", "img": "../picsForBouquets/Freesia.jpg", "price": 45.99, "description": "Delicate Freesia bouquet, sweet and fragrant." },
+  { "name": "Gardenia", "img": "../picsForBouquets/Gardenia.jpg", "price": 33.99, "description": "Elegant Gardenia bouquet, fragrant and luxurious." },
+  { "name": "Hibiscus", "img": "../picsForBouquets/Hibiscus.jpg", "price": 30.99, "description": "Tropical Hibiscus bouquet, vibrant and eye-catching." },
+  { "name": "Hyacinth", "img": "../picsForBouquets/Hyacinth.jpg", "price": 10.99, "description": "Fragrant Hyacinth bouquet, colorful and fresh." },
+  { "name": "Hydrangea", "img": "../picsForBouquets/hydrangea.jpg", "price": 10.99, "description": "Beautiful Hydrangea bouquet, soft and romantic." },
+  { "name": "Jasmine", "img": "../picsForBouquets/jasmine.jpg", "price": 10.99, "description": "Sweet Jasmine bouquet, aromatic and elegant." },
+  { "name": "Lavender", "img": "../pic/levender.jpg", "price": 20.99, "description": "Calming Lavender bouquet, perfect for relaxation." },
+  { "name": "Lily", "img": "../picsForBouquets/lily.jpg", "price": 110.99, "description": "Fragrant Lily bouquet, elegant and timeless." },
+  { "name": "Magnolia", "img": "../picsForBouquets/magnolia.jpg", "price": 145.99, "description": "Beautiful Magnolia bouquet, soft and sophisticated." },
+  { "name": "Orchid", "img": "../picsForBouquets/orchid.jpg", "price": 118.99, "description": "Exotic Orchid bouquet, luxurious and long-lasting." },
+  { "name": "Poppy", "img": "../picsForBouquets/Poppy.jpg", "price": 56.99, "description": "Bright Poppy bouquet, lively and cheerful." },
+  { "name": "Ranunculus", "img": "../picsForBouquets/Ranunculus.jpg", "price": 90.99, "description": "Elegant Ranunculus bouquet, delicate and colorful." },
+  { "name": "RedRoses", "img": "../picsForBouquets/RedRoses.jpg", "price": 140.99, "description": "Classic Red Roses, symbol of love and passion." },
+  { "name": "Spider Lily", "img": "../picsForBouquets/SpiderLiliy.jpg", "price": 47.99, "description": "Unique Spider Lily bouquet, exotic and striking." },
+  { "name": "Sun Flower", "img": "../picsForBouquets/sunflower.jpg", "price": 40.99, "description": "Sunny Sunflower bouquet, brings happiness and warmth." },
+  { "name": "Blue Peony", "img": "../pic/bluepeony.jpg", "price": 37.99, "description": "Lush Blue Peony bouquet, romantic and charming." },
+  { "name": "Pink Roses", "img": "../pic/pinkroses.jpg", "price": 29.99, "description": "Lovely Pink Roses bouquet, perfect for any occasion." },
+  { "name": "Red Orchid", "img": "../pic/redorchid.jpg", "price": 40.99, "description": "Exquisite Red Orchid bouquet, luxurious and elegant." },
+  {
+    "name": "Sunflowers",
+    "img": "../pic/sunflower.jpg",
+    "price": 34.99,
+    "description": "Cheerful sunflowers to bring joy to your day"
+  },
+  {
+    "name": "Pink Roses",
+    "img": "../pic/pinkroses.jpg",
+    "price": 29.99,
+    "description": "Elegant roses for someone special"
+  },
+  {
+    "name": "Spring Tulips",
+    "img": "../pic/tupils.jpg",
+    "price": 24.99,
+    "description": "Bright tulips to color your home",
+    "badge": "Best Seller"
+  },
+  {
+    "name": "Lily",
+    "img": "../pic/Lily.jpg",
+    "price": 22.99,
+    "description": "A symbol of light in the shadows."
+  },
+  {
+    "name": "Red Orchid",
+    "img": "../pic/redorchid.jpg",
+    "price": 40.99,
+    "description": "Red orchid, passion in full bloom"
+  },
+  {
+    "name": "Levender",
+    "img": "../pic/levender.jpg",
+    "price": 29.99,
+    "description": "A touch of purple, a world of peace",
+    "badge": "Sale",
+    "oldPrice": 37.99
+  },
+  {
+    "name": "Hydrangea",
+    "img": "../pic/hydrangea.jpg",
+    "price": 34.99,
+    "description": "Beauty in every shade"
+  }
+]
+
+

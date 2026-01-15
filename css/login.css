@@ -1,0 +1,148 @@
+/* BASE (same as createaccount) */
+html, body {
+  height: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: url("../pic/background1.jpg") no-repeat center / cover;
+}
+
+/* CENTER CONTAINER (same idea as auth-modal-container) */
+.login-wrapper{
+  min-height: calc(100vh - 60px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px 20px;
+  box-sizing: border-box;
+}
+
+/* FORM BOX -> look like auth-fieldset */
+.login-form{
+  width: 100%;
+  max-width: 520px;
+  border: 2px solid #3d2e22;
+  border-radius: 8px;
+  padding: 26px 22px;
+  box-shadow: 0 4px 10px rgba(163, 160, 135, 0.1);
+  background-color: rgba(255,255,255,0.95);
+}
+
+/* Title like legend */
+.login-form h2{
+  margin: 0 0 18px;
+  padding: 0 10px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #3d2e22;
+  border-bottom: 2px solid #df91ab;
+  display: inline-block;
+}
+
+/* Labels */
+.login-form label{
+  display: block;
+  font-size: 14px;
+  margin: 14px 0 6px;
+  color: #3d2e22;
+  font-weight: 600;
+}
+
+/* Inputs like .form-input */
+.login-form input[type="email"],
+.login-form input[type="password"]{
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #3d2e22;
+  background: #fff;
+  font-size: 15px;
+  outline: none;
+  border-radius: 0; 
+  box-sizing: border-box;
+  display: block;
+
+}
+
+.login-form input[type="email"]:focus,
+.login-form input[type="password"]:focus{
+  border-color: #c87495;
+  box-shadow: 0 0 0 3px rgba(200, 116, 149, 0.25);
+}
+
+/* Options row */
+.options{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  font-size: 13px;
+  color: #3d2e22;
+}
+
+.options .remember{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.forgot{
+  text-decoration: none;
+  color: #3d2e22;
+  font-weight: 600;
+}
+
+.forgot:hover{
+  text-decoration: underline;
+}
+
+/* Button like auth-button */
+.login-form button{
+  width: 100%;
+  margin-top: 18px;
+  padding: 16px 22px;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(135deg, #df91ab, #c87495);
+  color: #fff;
+  font-weight: 900;
+  font-size: 18px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.login-form button:hover{
+  background: linear-gradient(135deg, #c87495, #df91ab);
+  transform: translateY(-2px);
+}
+
+/* Register link */
+.register-link{
+  margin-top: 16px;
+  font-size: 13px;
+  text-align: center;
+  color: #3d2e22;
+}
+
+.register-link a{
+  font-weight: 700;
+  color: #3d2e22;
+  text-decoration: none;
+}
+
+.register-link a:hover{
+  text-decoration: underline;
+}
+.footer-bottom {
+  position: fixed;
+  bottom: 20px;              
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  width: 100%;
+  pointer-events: none;      
+}
